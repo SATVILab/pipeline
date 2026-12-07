@@ -2,8 +2,23 @@ Package: pipeline
 Type: Package
 Title: Provides structured interface for statistical analysis
 Version: 0.0.0.9006
-Author: Miguel Julio Rodo
-Maintainer: Miguel Julio Rodo <rdxmig002@myuct.ac.za>
+Authors@R: c(
+  person("Miguel J.", "Rodo", email = "miguel.rodo@uct.ac.za",
+         role = c("aut", "cre"),
+         comment = c(ORCID = "0000-0002-2036-4878")),
+  person("Virginie", "Rozot", role = "ctb"),
+  person("Constance", "Schreuder", role = "ctb"),
+  person("Stanley", "Kimbung", role = "ctb"),
+  person("Nicole", "Bilek", role = "ctb"),
+  person("Michelle", "Fisher", role = "ctb"),
+  person("Francesca", "Little", role = "ctb"),
+  person("Mark", "Hatherill", role = "ctb"),
+  person("Thomas J.", "Scriba", email = "thomas.scriba@uct.ac.za",
+         role = "ctb"),
+  person("University of Cape Town", role = "cph",
+         comment = "South African Tuberculosis Vaccine Initiative (SATVI)")
+  )
+Maintainer: Miguel J. Rodo <miguel.rodo@uct.ac.za>
 Description: More about what it does (maybe more than one line)
     Use four spaces when indenting paragraphs within the Description.
 License: MIT + file LICENSE
