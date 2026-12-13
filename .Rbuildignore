@@ -6,3 +6,4 @@
 ^AGENTS\.md$
 ^_dependencies\.R$
 ^\.comp/(agent|notes|artefacts)($|/)
+^\.agents$
